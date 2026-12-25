@@ -21,5 +21,14 @@
     "pagina": "musicas/like-a-stone-audioslave/",
     "video": "https://www.youtube.com/watch?v=Jsy2qYa-U3Q",
     "formato": "Partitura no vídeo"
+  },
+  {
+    "id": "californication-red-hot-chili-peppers",
+    "titulo": "Californication",
+    "artista": "Red Hot Chili Peppers",
+    "estilo": "Rock",
+    "pagina": "musicas/californication-red-hot-chili-peppers/",
+    "formato": "Material pendente",
+    "status": "aguardando-material"
   }
 ]

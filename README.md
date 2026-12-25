@@ -41,3 +41,7 @@ O vídeo é reproduzido pelo player do YouTube; não é armazenado neste reposit
 ## Like a Stone — Audioslave
 
 Segunda música do catálogo, na versão de bateria para iniciantes do vídeo fornecido. A partitura é acompanhada no próprio player original do YouTube; não há imagens separadas nem marcador externo para esta música. A página inclui anotações salvas no navegador.
+
+## Californication — Red Hot Chili Peppers
+
+Entrada no repertório com página de anotações locais. O material de estudo ainda está pendente: nenhum áudio, vídeo ou partitura foi incluído. O campo opcional `status: "aguardando-material"` identifica esse estado no cartão do catálogo.

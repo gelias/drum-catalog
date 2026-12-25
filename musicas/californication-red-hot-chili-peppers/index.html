@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Californication, do Red Hot Chili Peppers, no seu repertório de bateria. Registre suas anotações de estudo.">
+  <meta name="theme-color" content="#141b24">
+  <title>Californication · Red Hot Chili Peppers | Drum Catalog</title>
+  <link rel="stylesheet" href="../../assets/catalogo.css">
+  <style>
+    .song-main{max-width:1000px;padding:12px 28px 60px}
+    .back{display:inline-block;font-size:1rem;color:#525e52;margin-bottom:28px;text-decoration:underline;text-underline-offset:4px}
+    .song-heading{margin-bottom:28px}
+    .song-heading .eyebrow{font-size:.875rem;color:#875020;letter-spacing:1.5px}
+    .song-heading h1{font-size:clamp(2rem,6vw,3.25rem);letter-spacing:-.04em;margin:12px 0;overflow-wrap:anywhere}
+    .song-heading p{font-size:1rem;color:#525e52;margin:0}
+    .material-status,.study-note{background:white;border:1px solid #dce1d6;border-radius:12px;padding:28px;margin-top:24px}
+    .status-label{display:inline-block;font-size:.875rem;font-weight:700;color:#7a441b;background:#fff0e4;border-radius:6px;padding:8px 12px;margin-bottom:16px}
+    .material-status h2,.study-note h2{font-size:1.25rem;line-height:1.4;margin:0 0 12px}
+    .material-status p,.study-note p{font-size:1rem;line-height:1.7;color:#525e52;margin:0}
+    .study-note label{display:block;font-size:1rem;margin:20px 0 10px}
+    .study-note textarea{display:block;font:inherit;font-size:1rem;line-height:1.6;width:100%;min-height:180px;padding:14px;resize:vertical;border:1px solid #aab4a7;border-radius:8px;background:#fff;color:#141b24}
+    .study-note textarea:focus-visible{outline:3px solid #fa8d42;outline-offset:3px}
+    .study-note .note-status{font-size:.875rem;margin-top:12px}
+    @media(max-width:600px){.song-main{padding:8px 16px 40px}.material-status,.study-note{padding:20px}}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="../../" aria-label="Drum Catalog, início"><span class="brand-mark" aria-hidden="true">Ⅱ</span> DRUM <span>CATALOG</span></a>
+    <span class="top-label">SUA ESTANTE DE BATERIA</span>
+  </header>
+  <main class="song-main">
+    <a class="back" href="../../">Voltar ao catálogo</a>
+    <div class="song-heading">
+      <div class="eyebrow">RED HOT CHILI PEPPERS / ROCK</div>
+      <h1>Californication</h1>
+      <p>Seu próximo estudo de bateria.</p>
+    </div>
+    <section class="material-status" aria-labelledby="material-title">
+      <span class="status-label">Material pendente</span>
+      <h2 id="material-title">Música adicionada ao repertório</h2>
+      <p>A partitura e o áudio de estudo ainda não foram adicionados. Enquanto isso, registre seus objetivos e dúvidas para a próxima sessão.</p>
+    </section>
+    <section class="study-note" aria-labelledby="notes-title">
+      <h2 id="notes-title">Anotações de estudo</h2>
+      <p>Guarde aqui o que você quer praticar e levar para a próxima aula.</p>
+      <label for="notes">O que praticar na próxima sessão?</label>
+      <textarea id="notes" placeholder="Objetivos, dúvidas para a aula e observações do treino..." aria-describedby="noteStatus"></textarea>
+      <p id="noteStatus" class="note-status" role="status">As anotações ficam salvas apenas neste navegador.</p>
+    </section>
+  </main>
+  <script>
+    const notes = document.getElementById('notes');
+    const status = document.getElementById('noteStatus');
+    const key = 'drum-catalog:californication-red-hot-chili-peppers:notes';
+    try {
+      notes.value = localStorage.getItem(key) || '';
+    } catch (error) {
+      status.textContent = 'O armazenamento está indisponível. Copie suas anotações antes de sair.';
+    }
+    notes.addEventListener('input', () => {
+      try {
+        localStorage.setItem(key, notes.value);
+        status.textContent = 'Anotações salvas neste navegador.';
+      } catch (error) {
+        status.textContent = 'Não foi possível salvar. Copie suas anotações antes de sair.';
+      }
+    });
+  </script>
+</body>
+</html>
